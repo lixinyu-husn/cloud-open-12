@@ -1,0 +1,21 @@
+{
+  "key_id": "K30",
+  "generation": 1,
+  "salt": "0662ce8ea06e779cd5dbead795939741",
+  "owner_name": "mtt",
+  "owner_uid": "79673627-51de-4666-8997-2c2ef3517881",
+  "base_fp": "02a185e24d73",
+  "server_repo": "lixinyu-husn/cloud-open-12",
+  "envelope": "keys/K30-gen1.enc",
+  "cron": "29 */2 * * *",
+  "concurrency_group": "eternal-K30",
+  "triad_group": "T10",
+  "triad_role": "C",
+  "peers": [
+    "K28",
+    "K29",
+    "K49",
+    "K50"
+  ],
+  "credential_status": "pending_relogin"
+}
